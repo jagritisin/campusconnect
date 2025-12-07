@@ -1,0 +1,12 @@
+# ignore node modules
+backend/node_modules/
+frontend/node_modules/
+
+# build output
+backend/dist/
+frontend/dist/
+
+# env files
+backend/.env
+frontend/.env
+.env
